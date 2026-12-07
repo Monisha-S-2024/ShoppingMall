@@ -7,6 +7,7 @@ The Shopping Mall Management System is a backend application developed using Jav
 The application uses PostgreSQL for relational database management, Spring Data JPA for database persistence, and Spring Web for developing REST APIs. Postman is used to test and validate API endpoints.
 
 🎯 Project Objectives
+
 💻 Develop a backend application using Java and Spring Boot.
 🗄️ Integrate PostgreSQL for database storage and management.
 🔗 Implement RESTful APIs for application operations.
@@ -36,6 +37,7 @@ Technology	Purpose
 Postman was used to test the API endpoints using the following HTTP methods:
 
 HTTP Method	Operation
+
 📥 GET	Retrieve records
 📤 POST	Create records
 🔄 PUT	Update records
